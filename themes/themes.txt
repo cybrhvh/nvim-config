@@ -20,3 +20,28 @@ tokyonight-day
 tokyonight-moon
 tokyonight-night
 tokyonight-storm
+
+
+# vague-theme/vague.nvim
+
+vague
+
+
+# bluz71/vim-moonfly-colors
+
+moonfly
+
+
+# scottmckendry/cyberdream.nvim
+
+cyberdream
+cyberdream-light
+cyberdream-muted
+
+
+# rose-pine/neovim
+
+rose-pine
+rose-pine-dawn
+rose-pine-main
+rose-pine-moon
