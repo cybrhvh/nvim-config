@@ -1,0 +1,22 @@
+# yorumicolors/yorumi.nvim
+
+yorumi
+yorumi-abyss
+
+
+# evergardentheme/nvim
+
+evergarden
+evergarden-fall
+evergarden-spring
+evergarden-summer
+evergarden-winter
+
+
+# folke/tokyonight.nvim
+
+tokyonight
+tokyonight-day
+tokyonight-moon
+tokyonight-night
+tokyonight-storm
